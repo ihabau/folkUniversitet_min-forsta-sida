@@ -11,7 +11,8 @@ ut på att sätta upp arbetsytan i VS Code, bygga ett komplett HTML-skelett för
 hand och lära sig skriva semantisk kod — utan CSS, fokus ligger helt på
 struktur och betydelse.
 
-Tema för sidan: jag själv (profilsida).
+Tema för sidan: workshopens kontrollfrågor besvarade direkt på sidan
+(checkpoint-svar, tre taggar med motiveringar och trestegsmetoden).
 
 Semantisk HTML innebär att man väljer taggar efter vad innehållet *betyder* —
 t.ex. `header` för sidhuvud, `main` för huvudinnehåll och `footer` för sidfot —
@@ -69,8 +70,8 @@ min-forsta-sida/
 - [x] Jag har en egen mapp + `index.html` som öppnas i webbläsaren.
 - [x] Skelettet är komplett: DOCTYPE, html, head (meta + title), body.
 - [x] Jag har minst tre semantiska områden (`header`, `main`, `footer` — gärna `section`).
-- [ ] Jag använder minst `h1`, `h2`, `p` och `a`.
-- [ ] Jag kan peka på tre taggar och säga **varför** (betydelse — steg 1 → 2).
-- [ ] Jag kan säga vad semantisk HTML är (egna ord, 1–2 meningar).
-- [ ] Jag kan kort beskriva trestegsmetoden när jag väljer tagg.
-- [ ] Jag vet varför det vore sämre att byta ut `header` mot `div`.
+- [x] Jag använder minst `h1`, `h2`, `p` och `a`.
+- [x] Jag kan peka på tre taggar och säga **varför** (betydelse — steg 1 → 2).
+- [x] Jag kan säga vad semantisk HTML är (egna ord, 1–2 meningar).
+- [x] Jag kan kort beskriva trestegsmetoden när jag väljer tagg.
+- [x] Jag vet varför det vore sämre att byta ut `header` mot `div`.
